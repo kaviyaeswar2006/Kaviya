@@ -1,0 +1,10 @@
+let studentName = "Kaviya";
+let age = 19;
+console.log(studentName);
+console.log(age);
+studentName = "gopika";
+age = 18;
+console.log(studentName);
+console.log(age);
+const country = "India";
+console.log(country); 

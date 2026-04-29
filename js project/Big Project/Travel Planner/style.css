@@ -1,0 +1,47 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: url('bg.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+header {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.container {
+    padding: 10px;
+    text-align: center;
+}
+
+input, button {
+    padding: 20px;
+    margin: 15px;
+}
+
+button {
+    background: black;
+    color: gold;
+    border: brown;
+}
+
+button:hover {
+    background: blue;
+}
+
+.hidden {
+    display: none;
+}
+
+
+li {
+    color: black;
+    background: white;
+    margin: 50px;
+    padding: 5px;
+    border-radius: 8px;
+}
